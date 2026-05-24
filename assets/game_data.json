@@ -1,0 +1,35 @@
+{
+    "settings": {
+        "music_volume": 0.0,
+        "sfx_volume": 0.0,
+        "screen_shake": true,
+        "particles": true
+    },
+    "highscores": [
+        {
+            "name": "8",
+            "score": 2650,
+            "date": "2026-05-23"
+        },
+        {
+            "name": "CYBER_VIPER",
+            "score": 2500,
+            "date": "2026-05-23"
+        },
+        {
+            "name": "GRID_RUNNER",
+            "score": 1800,
+            "date": "2026-05-23"
+        },
+        {
+            "name": "NEON_HACKER",
+            "score": 1200,
+            "date": "2026-05-23"
+        },
+        {
+            "name": "SNAKE_SHADOW",
+            "score": 800,
+            "date": "2026-05-23"
+        }
+    ]
+}
